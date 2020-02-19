@@ -1,0 +1,219 @@
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\ResGen.read.1.tlog
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\ResGen.write.1.tlog
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\FRANKLIN UREY\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\fburey\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\GenerateResource.write.1.tlog
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\ResolveAssemblyReference.cache
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\GenerateResource.read.1.tlog
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\GenerateResource.write.1.tlog
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\Administrador\Documents\Visual Studio 2010\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.GenerateResource.Cache
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\furey\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbprojResolveAssemblyReference.cache
+C:\Users\usuario\Documents\Visual Studio 2012\Projects\Proyectos\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\Users\usuario\Documents\Visual Studio 2012\Projects\Proyectos\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\usuario\Documents\Visual Studio 2012\Projects\Proyectos\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\usuario\Documents\Visual Studio 2012\Projects\Proyectos\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbprojResolveAssemblyReference.cache
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.GenerateResource.Cache
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+E:\Users2\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+E:\Users2\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+E:\Users2\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+E:\Users2\wmejia\Documents\Visual Studio 2012\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+I:\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+I:\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+I:\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+I:\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+K:\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+K:\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+K:\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+K:\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.GenerateResource.Cache
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\wmejia\Documents\Visual Studio 2013\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.GenerateResource.Cache
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.CoreCompileInputs.cache
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportSource.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.Shared.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\FlashControlV71.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\System.Web.Services.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\ShockwaveFlashObjects.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\bin\Debug\stdole.dll
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\Users\wmejia\Documents\Visual Studio 2017\Projects\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbprojResolveAssemblyReference.cache
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+D:\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\stdole.dll
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbprojResolveAssemblyReference.cache
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.GenerateResource.Cache
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+D:\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\System.Web.Services.dll
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbprojResolveAssemblyReference.cache
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.GenerateResource.Cache
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb

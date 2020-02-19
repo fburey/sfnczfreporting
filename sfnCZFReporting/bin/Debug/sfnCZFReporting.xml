@@ -1,0 +1,63 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+sfnCZFReporting
+</name>
+</assembly>
+<members>
+<member name="T:sfnCZFReporting.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:sfnCZFReporting.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:sfnCZFReporting.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:sfnCZFReporting.My.Resources.Resources.cnxString">
+<summary>
+  Looks up a localized string similar to Provider=VFPOLEDB.1;Mode=Read;Data Source={0}.
+</summary>
+</member>
+<member name="P:sfnCZFReporting.My.Resources.Resources.SufMaestro">
+<summary>
+  Looks up a localized string similar to MC.
+</summary>
+</member>
+<member name="T:sfnCZFReporting.sfn_resultErr">
+ <summary>
+ Clase Utilizada para retornar los errores encontrados
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:sfnCZFReporting.sfn_resultErr.AppendMsg(System.String)">
+ <summary>
+ Agregar Mensaje
+ </summary>
+ <param name="pcMsg"></param>
+ <remarks></remarks>
+</member>
+<member name="M:sfnCZFReporting.sfn_resultErr.AppendMsg(System.Int32,System.String)">
+ <summary>
+ Agregar Error y Mensaje
+ </summary>
+ <param name="pnError"></param>
+ <param name="pcMsg"></param>
+ <remarks></remarks>
+</member>
+<member name="T:sfnCZFReporting.sfn_ParaPrint">
+ <summary>
+ Clase para parametros de Impresion
+ </summary>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

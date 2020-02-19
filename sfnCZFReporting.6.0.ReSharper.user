@@ -1,0 +1,41 @@
+<Configuration>
+  <RecentFiles>
+    <RecentFiles>
+      <File id="D3BC725D-9136-45B9-BB97-22453C32E642/f:app.config" caret="1296" fromTop="23" />
+    </RecentFiles>
+    <RecentEdits>
+      <File id="D3BC725D-9136-45B9-BB97-22453C32E642/f:app.config" caret="1380" fromTop="25" />
+    </RecentEdits>
+  </RecentFiles>
+  <CompletionStatisticsManager>
+    <ItemStatistics item="Qualified:System.Data.DataTable">
+      <Item value="WriteXml`0" priority="23" />
+    </ItemStatistics>
+    <ItemStatistics item="VBCodeCompletionContextSimple">
+      <Item value="aPathFileDt" priority="13" />
+      <Item value="String`0" priority="13" />
+      <Item value="frmAcercaDe`0" priority="13" />
+    </ItemStatistics>
+    <ItemStatistics item="Qualified:@System.String">
+      <Item value="Empty" priority="11" />
+    </ItemStatistics>
+  </CompletionStatisticsManager>
+  <NAntValidationSettings>
+    <NAntPath value="" />
+  </NAntValidationSettings>
+  <UnitTestRunner>
+    <Providers />
+  </UnitTestRunner>
+  <UnitTestRunnerNUnit>
+    <NUnitInstallDir IsNull="False">
+    </NUnitInstallDir>
+    <UseAddins>Never</UseAddins>
+  </UnitTestRunnerNUnit>
+  <SettingsComponent>
+    <string />
+    <integer />
+    <boolean>
+      <setting name="SolutionAnalysisEnabled">False</setting>
+    </boolean>
+  </SettingsComponent>
+</Configuration>
