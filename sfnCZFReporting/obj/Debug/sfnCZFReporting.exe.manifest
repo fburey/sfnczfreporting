@@ -1,10 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
-  <asmv1:assemblyIdentity name="sfnCZFReporting.exe" version="2019.03.07.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="x86" type="win32" />
+  <asmv1:assemblyIdentity name="sfnCZFReporting.exe" version="2020.02.19.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="x86" type="win32" />
   <description asmv2:iconFile="icoapp.ico" xmlns="urn:schemas-microsoft-com:asm.v1" />
   <application />
   <entryPoint>
-    <assemblyIdentity name="sfnCZFReporting" version="2019.3.7.1" language="neutral" processorArchitecture="x86" />
+    <assemblyIdentity name="sfnCZFReporting" version="2020.2.19.1" language="neutral" processorArchitecture="x86" />
     <commandLine file="sfnCZFReporting.exe" parameters="" />
   </entryPoint>
   <trustInfo>
@@ -91,13 +91,13 @@
   </dependency>
   <dependency>
     <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="sfnCZFReporting.exe" size="1561600">
-      <assemblyIdentity name="sfnCZFReporting" version="2019.3.7.1" language="neutral" processorArchitecture="x86" />
+      <assemblyIdentity name="sfnCZFReporting" version="2020.2.19.1" language="neutral" processorArchitecture="x86" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-        <dsig:DigestValue>uSA2klRxkd++qKdLdrs9sEEYEp8=</dsig:DigestValue>
+        <dsig:DigestValue>2yHqfOpUnRBGrCmzsWqAd7cXU9A=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>
@@ -110,13 +110,13 @@
       <dsig:DigestValue>HJ3ZIF1Q1lil6CVyfik3qF/ruNU=</dsig:DigestValue>
     </hash>
   </file>
-  <file name="Datos\sfnPATHFILE.dbf" size="8135">
+  <file name="Datos\sfnPATHFILE.dbf" size="8649">
     <hash>
       <dsig:Transforms>
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-      <dsig:DigestValue>Vf3D6Now2X2d/SucX2xTu10Rb4c=</dsig:DigestValue>
+      <dsig:DigestValue>mKAy75s4NBn3ybUSjfyek/OdjcA=</dsig:DigestValue>
     </hash>
   </file>
   <file name="icoapp.ico" size="77547">
@@ -143,7 +143,7 @@
         <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
       </dsig:Transforms>
       <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
-      <dsig:DigestValue>Y+RTLQhoqsZrop3bvD4sj+1YdYM=</dsig:DigestValue>
+      <dsig:DigestValue>Z6fp25RvLRAgAGVuNNDgBOzK1W8=</dsig:DigestValue>
     </hash>
   </file>
   <file name="sfnCZFReporting.xml" size="1758">

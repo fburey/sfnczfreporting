@@ -46,9 +46,9 @@
     <ProductName>sfnCZFReporting</ProductName>
     <PublisherName>Corporacion de Zona Francas</PublisherName>
     <SuiteName>Sistema de Informacion Contable</SuiteName>
-    <MinimumRequiredVersion>2019.03.07.1</MinimumRequiredVersion>
+    <MinimumRequiredVersion>2020.02.19.1</MinimumRequiredVersion>
     <ApplicationRevision>1</ApplicationRevision>
-    <ApplicationVersion>2019.03.07.1</ApplicationVersion>
+    <ApplicationVersion>2020.02.19.1</ApplicationVersion>
     <UseApplicationTrust>false</UseApplicationTrust>
     <CreateDesktopShortcut>true</CreateDesktopShortcut>
     <PublishWizardCompleted>true</PublishWizardCompleted>
