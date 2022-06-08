@@ -215,7 +215,6 @@ C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
-C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbprojAssemblyReference.cache
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.CoreCompileInputs.cache
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.CopyComplete
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
@@ -240,3 +239,5 @@ C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
+C:\GIT\sfnczfreporting\sfnCZFReporting\bin\Debug\stdole.dll
+C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.AssemblyReference.cache
