@@ -218,3 +218,25 @@ C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbprojAssemblyReference.cache
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.CoreCompileInputs.cache
 C:\GIT\sfnczfreporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.CopyComplete
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.CDX
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\Datos\sfnPATHFILE.dbf
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.config
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe.manifest
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.application
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\stdole.dll
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.Resources.resources
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.GenerateResource.cache
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.CoreCompileInputs.cache
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.TrustInfo.xml
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe.manifest
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.application
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.CopyComplete
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.exe
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.xml
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.pdb
