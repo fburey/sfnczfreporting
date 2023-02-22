@@ -2,7 +2,7 @@
 <Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <PropertyGroup>
     <ProjectView>ShowAllFiles</ProjectView>
-    <PublishUrlHistory>\\192.168.25.23\contabilidad\APLIC\sfnCZFReporting\|\\192.168.25.23\contabilidad\APLIC\sfnCZFReporting\Nueva carpeta\|\\192.168.25.23\T\APLIC\sfnCZFReporting\|r\|\\wmejia-pc\Logos\Aplicacion\</PublishUrlHistory>
+    <PublishUrlHistory>\\192.168.25.23\publicaciones\sfnCZFReporting\|\\192.168.25.23\contabilidad\APLIC\sfnCZFReporting\|\\192.168.25.23\contabilidad\APLIC\sfnCZFReporting\Nueva carpeta\|\\192.168.25.23\T\APLIC\sfnCZFReporting\|r\</PublishUrlHistory>
     <InstallUrlHistory>\\192.168.25.23\contabilidad\APLIC\sfnCZFReporting\|\\192.168.25.23\contabilidad\APLIC\sfnCZFReporting\Nueva carpeta\|\\wmejia-pc\Logos\Aplicacion\|\\192.168.25.23\Publicaciones\CONTABILIDAD-1\|\\T\APLIC\sfnCZFReporting\</InstallUrlHistory>
     <SupportUrlHistory>
     </SupportUrlHistory>

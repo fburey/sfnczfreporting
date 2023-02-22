@@ -1,27 +1,27 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xrml="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
-  <assemblyIdentity name="sfnCZFReporting.application" version="2022.06.08.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="x86" xmlns="urn:schemas-microsoft-com:asm.v1" />
+  <assemblyIdentity name="sfnCZFReporting.application" version="2023.02.22.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="x86" xmlns="urn:schemas-microsoft-com:asm.v1" />
   <description asmv2:publisher="Corporacion de Zona Francas" co.v1:suiteName="Sistema de Informacion Contable" asmv2:product="sfnCZFReporting" xmlns="urn:schemas-microsoft-com:asm.v1" />
-  <deployment install="true" mapFileExtensions="true" minimumRequiredVersion="2022.06.08.1" co.v1:createDesktopShortcut="true">
+  <deployment install="true" mapFileExtensions="true" minimumRequiredVersion="2023.02.22.1" co.v1:createDesktopShortcut="true">
     <subscription>
       <update>
         <beforeApplicationStartup />
       </update>
     </subscription>
-    <deploymentProvider codebase="file://192.168.25.23/contabilidad/APLIC/sfnCZFReporting/sfnCZFReporting.application" />
+    <deploymentProvider codebase="file://192.168.25.23/publicaciones/sfnCZFReporting/sfnCZFReporting.application" />
   </deployment>
   <compatibleFrameworks xmlns="urn:schemas-microsoft-com:clickonce.v2">
     <framework targetVersion="4.5" profile="Full" supportedRuntime="4.0.30319" />
   </compatibleFrameworks>
   <dependency>
-    <dependentAssembly dependencyType="install" codebase="Application Files\sfnCZFReporting_2022_06_08_1\sfnCZFReporting.exe.manifest" size="19637">
-      <assemblyIdentity name="sfnCZFReporting.exe" version="2022.06.08.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="x86" type="win32" />
+    <dependentAssembly dependencyType="install" codebase="Application Files\sfnCZFReporting_2023_02_22_1\sfnCZFReporting.exe.manifest" size="19640">
+      <assemblyIdentity name="sfnCZFReporting.exe" version="2023.02.22.1" publicKeyToken="0000000000000000" language="neutral" processorArchitecture="x86" type="win32" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>26iIT2/itpotoCNhuYiBES691fydiYbmzSslULo5QJo=</dsig:DigestValue>
+        <dsig:DigestValue>YNZI6fS13ZTL5yUV1258tgy0uypYMw4eGvc6M1y/fLA=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

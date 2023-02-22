@@ -227,6 +227,7 @@ C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.exe
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.pdb
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\sfnCZFReporting.xml
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\bin\Debug\stdole.dll
+C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.vbproj.AssemblyReference.cache
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmAcercaDe.resources
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmReport.resources
 C:\DISCO D\GIT\sfnCZFReporting\sfnCZFReporting\obj\Debug\sfnCZFReporting.frmVisorReport.resources
